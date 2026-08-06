@@ -80,7 +80,7 @@ if uploaded_file is not None:
     col1, col2 = st.columns(2)
     with col1:
         st.subheader("Input")
-        st.image(image, use_container_width=True)
+        st.image(image, width=400)
 
     with st.spinner("Running detection..."):
         t0 = time.time()
@@ -97,7 +97,7 @@ if uploaded_file is not None:
 
     with col2:
         st.subheader("Detections")
-        st.image(annotated, use_container_width=True)
+        st.image(annotated, width=400)
 
     st.caption(f"Inference time: {elapsed:.2f}s")
 

@@ -1,3 +1,4 @@
+Live link: https://weapondetection-dpgticucvlbjk5bxjluqsq.streamlit.app/
 # Weapon Detection (X-Ray Images) — YOLOv11
 
 Fine-tuned YOLOv11 nano model that detects prohibited items in baggage

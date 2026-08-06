@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['gun', 'hammer', 'knife', 'pliers', 'scissors', 'wrench']
+
+roboflow:
+  workspace: deeplearning-0xtxh
+  project: xray-yci0j-somub
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/deeplearning-0xtxh/xray-yci0j-somub/dataset/dataset
